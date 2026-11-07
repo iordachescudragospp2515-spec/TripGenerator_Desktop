@@ -30,4 +30,4 @@ Link Trello: https://trello.com/b/ZphG3UWA/desktop
 
 ## 8. Prezentarea proiectului în Google Slides
 Prezentarea finală în Google Slides va include scopul aplicației, funcționalitățile și activitatea realizată în Figma, Trello și GitHub.
-Link Google Slides: [adaugă linkul prezentării]
+Link Google Slides: https://docs.google.com/presentation/d/1lxvt8610Zp0SBpCyBiwfQ7wPGDpoNiZAuaLUD2MawvQ/edit?usp=sharing
